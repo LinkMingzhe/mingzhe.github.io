@@ -9,56 +9,34 @@ redirect_from:
 
 {% include base_path %}
 
+[Download PDF CV]({{ base_path }}/files/Mingzhe_Yu_Resume.pdf)
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
 
-Work experience
+- *2025.08 - Present*, Ph.D. in Computer Science, School of Computing and Information Systems, Singapore Management University. Supervisor: Assistant Professor Yunshan Ma.
+- *2022.08 - 2025.06*, M.Eng. in Artificial Intelligence, Shandong University.
+- *2018.08 - 2022.06*, B.Eng. in Software Engineering, Artificial Intelligence Class, Shandong University.
+
+Research Interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- Generative recommendation
+- Multimodal generation
+- Preference alignment
+- Computational fashion
+- Personalized and interpretable recommender systems
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Honors and Awards
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+
+- *2025*: ICME 2025 Best Student Paper.
+- *2024*: Shandong University Inspur Scholarship.
+- *2024*: Shandong University Outstanding Graduate.
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
+<ul>{% for post in site.publications reversed %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
